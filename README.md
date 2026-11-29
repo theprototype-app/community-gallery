@@ -65,3 +65,12 @@ maintainer reviews and merges, and CI validates every entry.
 
 v1 keeps it simple: star this repo, react on an entry's PR, or open a
 Discussion. No accounts, no backend.
+
+## Licence
+
+The scripts and other repository files (`scripts/`, `.github/`, `gallery.json`, this README) are under the
+MIT License in [`LICENSE`](LICENSE). Each entry keeps its own licence: the one named in its `entry.json` and
+its `gallery.json` row (`CC0-1.0`, `CC-BY-4.0` or `MIT`) covers that entry's folder.
+
+The names "theprototype" and "theprototype.app" and the logo are not under either licence; see
+[TRADEMARKS.md](https://github.com/theprototype-app/core/blob/main/TRADEMARKS.md) in the core repository.
